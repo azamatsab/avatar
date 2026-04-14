@@ -1,0 +1,54 @@
+# Large dependencies (cloned, not part of this repo)
+ComfyUI/
+ai-toolkit/
+
+# Model weights (tens of GB total)
+models/
+output/*.safetensors
+output/*.pt
+output/optimizer.pt
+output/**/*.safetensors
+output/**/*.pt
+*.onnx
+*.pth
+
+# Training dataset (personal photos, not for public repo)
+dataset/raw/
+dataset/processed/
+dataset/analysis.json
+dataset/annotated.jpg
+dataset/processed_grid.jpg
+dataset/crop_log.json
+selected/
+selected.zip
+/WhatsApp*.jpeg
+/WhatsApp*.jpg
+/grid*.jpg
+/new_grid.jpg
+/ckpt_grid.jpg
+/compare_prompt0.jpg
+/pulid_test.png
+
+# Logs
+*.log
+output/train.log
+comfy.log
+pulid_gen.log
+full_gen.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.hf_token
+*.env
+.env

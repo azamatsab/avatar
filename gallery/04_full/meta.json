@@ -1,0 +1,74 @@
+[
+  {
+    "idx": 0,
+    "tag": "studio_portrait",
+    "prompt": "a close-up portrait photo of ohwx man, studio lighting, neutral grey background, cinematic",
+    "seed": 42,
+    "file": "00_studio_portrait.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 1,
+    "tag": "tokyo_neon",
+    "prompt": "a photo of ohwx man walking in a neon-lit tokyo street at night, rain reflections, cinematic",
+    "seed": 43,
+    "file": "01_tokyo_neon.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 2,
+    "tag": "cafe_smile",
+    "prompt": "a photo of ohwx man smiling, sitting in a cozy cafe, warm window light",
+    "seed": 44,
+    "file": "02_cafe_smile.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 3,
+    "tag": "business_suit",
+    "prompt": "a professional headshot photo of ohwx man wearing a dark business suit, office background",
+    "seed": 45,
+    "file": "03_business_suit.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 4,
+    "tag": "lab_coat",
+    "prompt": "a photo of ohwx man in a white lab coat, holding a tablet, modern research lab background",
+    "seed": 46,
+    "file": "04_lab_coat.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 5,
+    "tag": "stage_speaker",
+    "prompt": "a photo of ohwx man giving a presentation on stage, microphone, blurred audience, dramatic spotlight",
+    "seed": 47,
+    "file": "05_stage_speaker.jpg",
+    "source": "copied from pulid gallery (CN not applicable)"
+  },
+  {
+    "idx": 6,
+    "tag": "forest_hike",
+    "prompt": "a photo of ohwx man hiking in an autumn forest, wearing an outdoor jacket, golden hour light",
+    "seed": 48,
+    "file": "06_forest_hike.jpg",
+    "gen_seconds": 30.1
+  },
+  {
+    "idx": 7,
+    "tag": "mountain_winter",
+    "prompt": "a photo of ohwx man wearing a winter jacket on a snowy mountain peak, clear blue sky, full body",
+    "seed": 49,
+    "file": "07_mountain_winter.jpg",
+    "gen_seconds": 32.0
+  },
+  {
+    "idx": 8,
+    "tag": "desert_sunset",
+    "prompt": "a photo of ohwx man standing in a desert at sunset, sand dunes background, warm rim light",
+    "seed": 50,
+    "file": "08_desert_sunset.jpg",
+    "gen_seconds": 32.0
+  }
+]
